@@ -1,0 +1,41 @@
+REM *******************************************************************************************************************************************************************
+REM AUTHOR: TOM313 ;)
+REM orginal file from: https://github.com/Tom313pl/Badusb_rrivals if you find somebody selling it on any other platform pls report it to me EMAIL: tom313.com@gmail.com
+REM also i recommend checking my patrion where you can get the scrypts early (still in progress)
+REM DISCLAMER: "this scrypt is only for educational purposes"
+REM *******************************************************************************************************************************************************************
+
+DELAY 500
+
+HOLD d
+DELAY 2000
+RELEASE d
+
+v
+
+HOLD w
+DELAY 5000
+RELEASE w
+
+HOLD a
+DELAY 1000
+RELEASE a
+
+HOLD w
+DELAY 2000
+RELEASE w
+
+HOLD a
+DELAY 950
+RELEASE a
+
+MOUSEMOVE 10 0
+REPEAT 50
+
+3
+
+DELAY 1000
+
+HOLD LEFTCLICK
+DELAY 4500
+RELEASE LEFTCLICK
